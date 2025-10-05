@@ -1,0 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Delius+Unicase:wght@400;700&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Uncial+Antiqua&display=swap");
+
+body {
+  margin: 0;
+  font-family: "Noto Serif", serif;
+  background: linear-gradient(90deg, #ffffff, #d2edeb);
+}
